@@ -10,29 +10,41 @@ title: Tyler Luchko
 
 ## Current Position
 
-Associate Professor in the Department of Physics & Astronomy at California State University, Northridge
+Professor in the Department of Physics & Astronomy at California State University, Northridge (August 2024–present).
+
+## Research Interests
+
+Development of solvation theory and molecular modeling methods with applications to molecular biology and computer-aided drug discovery and design.
 
 ## Education
 
 2008 Ph.D., Department of Physics, University of Alberta, Canada.
+: National Institute for Nanotechnology, National Research Council, Canada.
+: Molecular modeling of protein-protein and protein-solvent interactions, focusing on microtubules and statistical mechanical molecular solvation theory.
 : Advisors: Dr. Jack Tuszynski and Dr. Andriy Kovalenko
 
-2000 B.Sc. Specialization Physics. University of Alberta, Canada.
+2000 B.Sc., Specialization Physics, University of Alberta, Canada.
 : 
 
 
 ## Research Experience
 
-Postdoctoral Associate 
+Associate Professor (August 2019–August 2024)
+: Department of Physics & Astronomy, California State University, Northridge.
+
+Assistant Professor (August 2013–August 2019)
+: Department of Physics & Astronomy, California State University, Northridge.
+
+Postdoctoral Associate (May 2009–August 2013)
 : BioMaPS Institute, Rutgers University, USA.
 : Advisor: Dr. David A. Case
 
-Postdoctoral Fellow 
+Postdoctoral Fellow (September 2008–April 2009)
 : Department of Mechanical Engineering, University of Alberta, Canada
 : National Institute for Nanotechnology, National Research Council, Canada. 
 : Advisor: Dr. Andriy Kovalenko
 
-Postdoctoral Fellow
+Postdoctoral Fellow (May 2008–August 2008)
 : Department of Oncology, University of Alberta, Canada
 : Advisor: Dr. Jack Tuszynski
 
@@ -42,48 +54,46 @@ Industrial Internship
 : Supervisor: Dr. Andriy Kovalenko
 
 Research Assistant
-: Natural Science and Engineering Research Council of Canada Undergraduate Summer Research Assistant
+: Natural Sciences and Engineering Research Council of Canada Undergraduate Summer Research Assistant
 : Department of Physics, Simon Fraser University, Canada
 : Supervisor: Dr. Jenifer Thewalt
 
 ## Teaching
 
-PHYS 100B General Physics II
-: Electricity and magnetism, light, and modern physics for non-physics majors.
+PHYS 497 Senior Project (2021–2026)
+: Research project and methods.
 
-PHYS 227 Physics III
-: Introduction to thermodynamics, relativity, quantum mechanics, atomic physics and particle physics for physics majors.
+PHYS 490 Computer Applications in Physics (2014–2016, 2025–2026)
+: Upper-division computational physics and numerical methods.
 
-PHYS 365 Experimental Physics I
+PHYS 431 Thermodynamics and Statistical Mechanics (2013–2014)
+: Upper-division thermodynamics and statistical mechanics of weakly interacting classical and quantum systems.
+
+PHYS 365 Experimental Physics I (2017–2019, 2023–2026)
 : Introduction to computational physics.
 
-PHYS 490 Computer Applications in Physics
-: Upper division computational physics and numerical methods.
+PHYS 227 Physics III (Thermal and Modern Physics) (2015–2017)
+: Introduction to thermodynamics, relativity, quantum mechanics, atomic physics and particle physics, primarily for physics and astronomy students.
 
-PHYS 431 Thermodynamics and Statistical Mechanics
-: Upper division thermodynamics and statistical mechanics of weakly interacting classical and quantum systems.
+PHYS 100B General Physics II (Electromagnetism, Optics, and Modern Physics) (2018–2026)
+: Introduction to electricity, magnetism, geometric optics, quantum mechanics, atomic physics, and nuclear physics, primarily for life-sciences students.
 
-## Funding
+## Current Funding
 
-### Current Funding
-
-PI, National Science Foundation Grant #2102668
-
-Co-PI, Research Corporation for Science Advancement Cottrell Collaborative Award 
-
-Sponsor, Research Corporation for Science Advancement Cottrell Postbac Award
-
-### Past Funding
-
-Extreme Science and Engineering Discovery Environment (XSEDE) Research Allocation TG-MCB190048
-
-Research Corporation for Science Advancement Cottrell Scholar Award #23967
-
-Principle Investigator, National Science Foundation Grant #1566638
-
-California State University Program for Education and Research in Biotechnology (CSUPERB) New Investigator Grant
+Principal Investigator, National Science Foundation Grant #2320846 (September 2023–August 2027)
+: *Equipment: MRI: Track 1 Acquisition of a high-performance computer cluster for computational biology*
 
 ## Refereed Publications
 
 {% include_relative refereed_publications.html %}
+
+## Preprint Publications
+
+{% include_relative preprint_publications.html %}
+
+## Manuals
+
+Contributor to the Amber manual since 2014.
+
+{% include_relative manual_publications.html %}
 
