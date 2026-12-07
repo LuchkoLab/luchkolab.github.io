@@ -16,11 +16,11 @@ The recommended free local runtime is Colima plus a Docker-compatible CLI. The p
 1. Install the runtime with MacPorts:
 
 ```bash
-sudo port install colima docker-cli
+sudo port install colima docker
 colima start
 ```
 
-If your local MacPorts tree exposes the Docker client under a different port name, install the Docker-compatible CLI package available on your system and then start Colima.
+The MacPorts `docker` port provides only the Docker client; Colima provides the engine. Optionally, install `docker-buildx-plugin` to avoid the legacy-builder deprecation warning during builds.
 
 1. Build the local development image:
 
@@ -79,4 +79,4 @@ If you want the same environment in VS Code, open this repository and run `Dev C
 
 ## Viewing the Webpages
 
-With the server running, open your browser to <http://0.0.0.0:4000/>. Changes to the source code (e.g., Markdown files) will update immediately.  Changes to `_config.yml` require the server to be restarted.
+With the server running, open your browser to <http://localhost:4000/>. Most browsers do not allow http connects. At last update, Firefox will. Changes to the source code (e.g., Markdown files) will update immediately.  Changes to `_config.yml` require the server to be restarted.
