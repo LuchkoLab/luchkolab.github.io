@@ -7,7 +7,7 @@ This repository supports one shared container definition for two workflows:
 
 Both paths use the same files in `.devcontainer/` so the Ruby and Jekyll environment stays consistent.
 
-## Setting-Up and Running Containers
+## Setting Up and Running Containers
 
 ### Local Setup on macOS
 
@@ -79,4 +79,4 @@ If you want the same environment in VS Code, open this repository and run `Dev C
 
 ## Viewing the Webpages
 
-With the server running, open your browser to <http://localhost:4000/>. Most browsers do not allow http connects. At last update, Firefox will. Changes to the source code (e.g., Markdown files) will update immediately.  Changes to `_config.yml` require the server to be restarted.
+With the server running, open your browser to <http://localhost:4000/>. Most browsers do not allow HTTP connections. At last update, Firefox will. Changes to the source code (e.g., Markdown files) will update immediately.  Changes to `_config.yml` require the server to be restarted.

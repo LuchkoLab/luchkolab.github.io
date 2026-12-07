@@ -36,10 +36,10 @@ Tiannah York Van Elslande - master's student (2022–present)
 #### Postdoctoral Scholars
 
 Felipe Silva Carvalho (2023–2025)
-: GPU acceleration
-: Ion parameterization
-: Machine learning methods
-: Hydration site identification
+: GPU acceleration.
+: Ion parameterization.
+: Machine learning methods.
+: Hydration site identification.
 
 Tsogbayar Tsednee (2017–2020)
 : Liquid state theory.
@@ -54,7 +54,7 @@ Michael Barton - master's and undergraduate student (2017–2021)
 : Absolute binding free energy calculations.
 
 Dylan Daw (2019–2023)
-: Room temperature ionic liquids.
+: Room-temperature ionic liquids.
 
 Vahe Grigorian - master's and undergraduate student (2020–2025)
 : Small molecule solvation and machine learning.
@@ -64,7 +64,7 @@ Garrett Limon - master's and undergraduate student (2015–2018)
 : Multipole description of solvation electrostatics.
 
 Sean Reilly (2020–2022)
-: Machine learning approximation for Ornstein-Zernike
+: Machine learning approximation for Ornstein-Zernike.
 
 #### Undergraduate Students
 
@@ -87,7 +87,7 @@ Jacob Kleine (2013–2015)
 : End-state host-guest binding free energy calculations.
 
 Jeffrey Lillibridge
-: End state host-guest binding free energy calculations.
+: End-state host-guest binding free energy calculations.
 
 Alexander McMahon (2020–2024)
 : RISM divalent ions.
@@ -97,7 +97,7 @@ Patrick McMillin (2016–2018)
 : End-state host-guest binding free energy calculations.
 
 Pascal Roney (2024–2026)
-: Machine learning approximation for 1D-RISM
+: Machine learning approximation for 1D-RISM.
 
 
 #### High School Students

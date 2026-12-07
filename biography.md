@@ -23,7 +23,7 @@ Development of solvation theory and molecular modeling methods with applications
 : Molecular modeling of protein-protein and protein-solvent interactions, focusing on microtubules and statistical mechanical molecular solvation theory.
 : Advisors: Dr. Jack Tuszynski and Dr. Andriy Kovalenko
 
-2000 B.Sc. Specialization Physics. University of Alberta, Canada.
+2000 B.Sc., Specialization Physics, University of Alberta, Canada.
 : 
 
 
@@ -64,10 +64,10 @@ PHYS 497 Senior Project (2021–2026)
 : Research project and methods.
 
 PHYS 490 Computer Applications in Physics (2014–2016, 2025–2026)
-: Upper division computational physics and numerical methods.
+: Upper-division computational physics and numerical methods.
 
 PHYS 431 Thermodynamics and Statistical Mechanics (2013–2014)
-: Upper division thermodynamics and statistical mechanics of weakly interacting classical and quantum systems.
+: Upper-division thermodynamics and statistical mechanics of weakly interacting classical and quantum systems.
 
 PHYS 365 Experimental Physics I (2017–2019, 2023–2026)
 : Introduction to computational physics.

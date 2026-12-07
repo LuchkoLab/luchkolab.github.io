@@ -6,7 +6,7 @@ layout: home
 title: Molecular modeling in our lab
 ---
 
-Our interests are in physical basis of molecular recognition and its role in the function of biomolecules.
+Our interests are in the physical basis of molecular recognition and its role in the function of biomolecules.
 
 Water and co-solvents are essential to this, mediating both the long- and short-range interactions of molecules. To improve the predictions of the structure and thermodynamics of water and co-solvents in computer simulations, we develop the 3D reference interaction site model (3D-RISM) theory of molecular solvation as part of the [AmberTools molecular modeling suite](http://ambermd.org/).
 

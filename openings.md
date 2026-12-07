@@ -5,7 +5,7 @@
 layout: basic
 title: Openings
 ---
-We currently have openings for undergraduate and masters students to join our group.
+We currently have openings for undergraduate and master's students to join our group.
 
 As a student in the group, you will have the opportunity to:
 
